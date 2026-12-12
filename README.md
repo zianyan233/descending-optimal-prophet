@@ -1,5 +1,7 @@
 # Descending-Optimal Free-Order Prophet Inequalities for Scale Families
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25120745.svg)](https://doi.org/10.5281/zenodo.25120745)
+
 **Author:** Yuanhongde Wang (ORCID: [0009-0002-0915-1481](https://orcid.org/0009-0002-0915-1481))
 
 A complete resolution and Lean 4 formalization of the open problem posed by Vianney Perchet at **Dagstuhl Seminar 25471** (*Online Algorithms beyond Competitive Analysis*, Section 4.1, *Dagstuhl Reports*, Vol. 15, Issue 11, pp. 131–132, 2026; DOI `10.4230/DagRep.15.11.114`), revisiting Hill & Hordijk (1985).
